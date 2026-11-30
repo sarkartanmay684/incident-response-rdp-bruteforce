@@ -1,0 +1,252 @@
+Total,%,Channel,ID,Event
+30544,75.8%,Sec,4625,Logon failure
+1890,4.7%,RDS-RCM,261,Unknown
+779,1.9%,Sec,4624,Logon success
+761,1.9%,Sec,4672,Admin logon
+630,1.6%,Sec,5379,Unknown
+532,1.3%,RDP-CoreTS,148,Unknown
+474,1.2%,Sec,4798,Unknown
+388,1.0%,RDP-CoreTS,72,Unknown
+297,0.7%,App,16394,Unknown
+296,0.7%,App,16384,Unknown
+264,0.7%,Sec,4799,Unknown
+163,0.4%,RDP-CoreTS,226,Unknown
+160,0.4%,Sys,16,Kerberos key integrity
+113,0.3%,RDP-CoreTS,102,Unknown
+113,0.3%,RDP-CoreTS,131,Unknown
+113,0.3%,RDP-CoreTS,141,Unknown
+113,0.3%,RDP-CoreTS,145,Unknown
+113,0.3%,RDP-CoreTS,65,Unknown
+104,0.3%,RDP-CoreTS,143,Unknown
+103,0.3%,Sys,112,Unknown
+100,0.2%,Sys,44,Unknown
+92,0.2%,Sys,6,New kernel filter driver
+86,0.2%,App,2562,Unknown
+84,0.2%,App,1034,Unknown
+76,0.2%,Sys,7040,Service start type changed
+75,0.2%,App,1003,Unknown
+74,0.2%,RDP-CoreTS,132,Unknown
+72,0.2%,Sys,19,Windows Update Installed
+68,0.2%,Sys,43,Unknown
+64,0.2%,RDP-CoreTS,140,Unknown
+53,0.1%,App,0,Unknown
+53,0.1%,RDS-LSM,34,Unknown
+49,0.1%,Sec,4634,Account logoff
+49,0.1%,Sec,4648,Explicit logon
+47,0.1%,RDP-CoreTS,142,Unknown
+47,0.1%,Sec,5061,Cryptographic operation
+41,0.1%,Sec,5058,Key file operation
+38,0.1%,App,15,Unknown
+36,0.1%,RDS-RCM,263,Unknown
+33,0.1%,Sec,4688,Process created
+29,0.1%,App,256,Unknown
+28,0.1%,Sys,1,Unknown
+25,0.1%,Sys,24,Unknown
+23,0.1%,RDS-LSM,40,Unknown
+18,0.0%,App,1001,Unknown
+18,0.0%,Sys,25,Unknown
+17,0.0%,Sys,10010,Unknown
+15,0.0%,App,23,Unknown
+15,0.0%,App,24,Unknown
+15,0.0%,RDS-LSM,24,Session disconnected
+15,0.0%,Sys,1501,Unknown
+14,0.0%,Sec,5382,Unknown
+14,0.0%,Sys,20,Unknown
+14,0.0%,Sys,36874,Unknown
+13,0.0%,Sec,5059,Key migration operation
+12,0.0%,RDS-RCM,1149,User authentication
+12,0.0%,Sys,12,Unknown
+12,0.0%,Sys,13,Unknown
+12,0.0%,Sys,18,Unknown
+12,0.0%,Sys,50036,Unknown
+12,0.0%,Sys,55,Unknown
+12,0.0%,Sys,98,Unknown
+11,0.0%,RDS-LSM,21,Shell start notification received
+11,0.0%,RDS-LSM,22,Unknown
+11,0.0%,RDS-LSM,41,Unknown
+11,0.0%,RDS-LSM,42,Unknown
+10,0.0%,RDS-LSM,59,Unknown
+10,0.0%,Sys,11,Unknown
+10,0.0%,Sys,6013,Unknown
+9,0.0%,App,900,Unknown
+9,0.0%,RDP-CoreTS,135,Unknown
+9,0.0%,RDS-LSM,32,Unknown
+9,0.0%,Sys,10016,Unknown
+9,0.0%,Sys,16977,Unknown
+9,0.0%,Sys,24641,Unknown
+9,0.0%,Sys,7001,Unknown
+9,0.0%,Sys,7045,New windows service
+8,0.0%,App,5617,Unknown
+8,0.0%,App,6000,Unknown
+8,0.0%,RDS-LSM,23,Session logoff
+8,0.0%,RDS-LSM,54,Unknown
+8,0.0%,Sys,3,Unknown
+7,0.0%,RDS-LSM,25,Unknown
+7,0.0%,Sys,1074,Unknown
+7,0.0%,Sys,15007,Unknown
+7,0.0%,Sys,15008,Unknown
+7,0.0%,Sys,35,Unknown
+7,0.0%,Sys,36,Unknown
+7,0.0%,Sys,7002,Unknown
+6,0.0%,App,1033,Unknown
+6,0.0%,App,1531,Unknown
+6,0.0%,App,1532,Unknown
+6,0.0%,App,5615,Unknown
+6,0.0%,App,8224,Unknown
+6,0.0%,RDS-RCM,20523,Unknown
+6,0.0%,RDS-RCM,258,Unknown
+6,0.0%,Sec,4616,System time changed
+6,0.0%,Sys,1040,Unknown
+6,0.0%,Sys,1041,Unknown
+6,0.0%,Sys,109,Unknown
+6,0.0%,Sys,14,Unknown
+6,0.0%,Sys,153,Unknown
+6,0.0%,Sys,16962,Unknown
+6,0.0%,Sys,16983,Unknown
+6,0.0%,Sys,172,Unknown
+6,0.0%,Sys,1800,Unknown
+6,0.0%,Sys,23,Unknown
+6,0.0%,Sys,238,Unknown
+6,0.0%,Sys,262,Unknown
+6,0.0%,Sys,27,KDC encryption type configuration
+6,0.0%,Sys,285,Unknown
+6,0.0%,Sys,286,Unknown
+6,0.0%,Sys,289,Unknown
+6,0.0%,Sys,290,Unknown
+6,0.0%,Sys,32,Unknown
+6,0.0%,Sys,37,Unknown
+6,0.0%,Sys,370,Unknown
+6,0.0%,Sys,379,Unknown
+6,0.0%,Sys,46,Unknown
+6,0.0%,Sys,50,Unknown
+6,0.0%,Sys,50037,Unknown
+6,0.0%,Sys,50103,Unknown
+6,0.0%,Sys,50104,Unknown
+6,0.0%,Sys,50105,Unknown
+6,0.0%,Sys,50106,Unknown
+6,0.0%,Sys,51,Unknown
+6,0.0%,Sys,51046,Unknown
+6,0.0%,Sys,51047,Unknown
+6,0.0%,Sys,52,Unknown
+6,0.0%,Sys,54,Unknown
+6,0.0%,Sys,577,Unknown
+6,0.0%,Sys,59,Unknown
+6,0.0%,Sys,6005,Unknown
+6,0.0%,Sys,6006,Unknown
+6,0.0%,Sys,6009,Unknown
+6,0.0%,Sys,6156,Unknown
+6,0.0%,Sys,7026,Windows service fail or crash
+5,0.0%,App,1,Unknown
+5,0.0%,App,1066,Unknown
+5,0.0%,App,902,Unknown
+5,0.0%,App,903,Unknown
+5,0.0%,Sys,1025,Unknown
+5,0.0%,Sys,1282,Unknown
+5,0.0%,Sys,15,Unknown
+5,0.0%,Sys,24709,Unknown
+5,0.0%,Sys,4097,Unknown
+5,0.0%,Sys,51057,Unknown
+5,0.0%,Sys,6166,Unknown
+4,0.0%,Sys,10,Unknown
+4,0.0%,Sys,1056,Unknown
+4,0.0%,Sys,1500,Unknown
+4,0.0%,Sys,1808,Unknown
+4,0.0%,Sys,4100,Unknown
+3,0.0%,App,258,Unknown
+3,0.0%,App,4097,Unknown
+3,0.0%,App,4625,Unknown
+3,0.0%,App,5,Unknown
+3,0.0%,App,6003,Unknown
+3,0.0%,RDP-CoreTS,100,Unknown
+3,0.0%,RDP-CoreTS,101,Unknown
+3,0.0%,RDP-CoreTS,104,Unknown
+3,0.0%,RDP-CoreTS,130,Unknown
+3,0.0%,RDP-CoreTS,162,Unknown
+3,0.0%,RDP-CoreTS,168,Unknown
+3,0.0%,RDP-CoreTS,169,Unknown
+3,0.0%,RDP-CoreTS,33,Unknown
+3,0.0%,RDP-CoreTS,66,Unknown
+3,0.0%,RDP-CoreTS,71,Unknown
+3,0.0%,RDP-CoreTS,98,Unknown
+3,0.0%,RDS-RCM,1136,Unknown
+3,0.0%,RDS-RCM,20524,Unknown
+3,0.0%,Sec,1100,Event logging service shutdown
+3,0.0%,Sec,4608,Windows startup
+3,0.0%,Sec,4647,User initiated logoff
+3,0.0%,Sec,4696,Primary token assigned to process
+3,0.0%,Sec,4732,Member added to security-enabled local group
+3,0.0%,Sec,4826,Unknown
+3,0.0%,Sec,4902,Per-user audit policy table created
+3,0.0%,Sec,5024,Firewall service started
+3,0.0%,Sec,5033,Firewall driver started
+3,0.0%,Sec,6417,Unknown
+3,0.0%,Sys,104,Event log cleared
+3,0.0%,Sys,24665,Unknown
+3,0.0%,Sys,5719,Unknown
+3,0.0%,Sys,6011,Unknown
+2,0.0%,App,1008,Unknown
+2,0.0%,App,102,Unknown
+2,0.0%,App,105,Unknown
+2,0.0%,App,1130,Unknown
+2,0.0%,App,16388,Unknown
+2,0.0%,App,301,Unknown
+2,0.0%,App,8197,Unknown
+2,0.0%,App,8230,Unknown
+2,0.0%,RDP-CoreTS,107,Unknown
+2,0.0%,Sec,4739,Domain policy changed
+2,0.0%,Sec,4740,User account locked out
+2,0.0%,Sec,5381,Unknown
+2,0.0%,Sys,20003,Unknown
+2,0.0%,Sys,22,Unknown
+2,0.0%,Sys,24666,Unknown
+2,0.0%,Sys,4,Unknown
+2,0.0%,Sys,578,Unknown
+1,0.0%,App,10000,Unknown
+1,0.0%,App,10001,Unknown
+1,0.0%,App,1004,Unknown
+1,0.0%,App,1005,Unknown
+1,0.0%,App,1010,Unknown
+1,0.0%,App,1013,Unknown
+1,0.0%,App,12288,Unknown
+1,0.0%,App,12289,Unknown
+1,0.0%,App,12304,Unknown
+1,0.0%,App,12307,Unknown
+1,0.0%,App,12311,Unknown
+1,0.0%,App,1704,Unknown
+1,0.0%,App,20481,Unknown
+1,0.0%,App,20482,Unknown
+1,0.0%,App,20488,Unknown
+1,0.0%,App,20489,Unknown
+1,0.0%,App,300,Unknown
+1,0.0%,App,302,Unknown
+1,0.0%,App,325,Unknown
+1,0.0%,App,326,Unknown
+1,0.0%,App,4108,Unknown
+1,0.0%,App,4109,Unknown
+1,0.0%,App,4111,Unknown
+1,0.0%,App,4112,Unknown
+1,0.0%,App,4113,Unknown
+1,0.0%,App,6001,Unknown
+1,0.0%,App,6004,Unknown
+1,0.0%,App,6005,Unknown
+1,0.0%,App,6006,Unknown
+1,0.0%,Sys,1023,Unknown
+1,0.0%,Sys,1027,Unknown
+1,0.0%,Sys,1034,Unknown
+1,0.0%,Sys,1281,Unknown
+1,0.0%,Sys,1502,Unknown
+1,0.0%,Sys,16993,Unknown
+1,0.0%,Sys,1801,Unknown
+1,0.0%,Sys,2,Unknown
+1,0.0%,Sys,2004,Unknown
+1,0.0%,Sys,24660,Unknown
+1,0.0%,Sys,24664,Unknown
+1,0.0%,Sys,24667,Unknown
+1,0.0%,Sys,28,Unknown
+1,0.0%,Sys,3260,Unknown
+1,0.0%,Sys,4096,Unknown
+1,0.0%,Sys,4500,Unknown
+1,0.0%,Sys,4501,Unknown
+1,0.0%,Sys,519,Unknown
+1,0.0%,Sys,6038,Unknown
+1,0.0%,Sys,7023,Windows service fail or crash
