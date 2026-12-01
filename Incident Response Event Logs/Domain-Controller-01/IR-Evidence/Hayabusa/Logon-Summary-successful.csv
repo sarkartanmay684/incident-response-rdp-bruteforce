@@ -1,0 +1,43 @@
+Successful,First Logon,Last Logon,Event,Target Account,Target Domain,Target Computer,Logon Type,Source Account,Source Domain,Source Computer,Source IP Address
+3288,2026-09-10T16:01:19.194821Z,2026-09-12T06:30:48.712197Z,Sec 4624,Incident-Respon$,CORP.LOCAL,Incident-Respon.corp.local,3 - Network,-,-,-,::1
+2294,2026-09-10T16:01:19.304332Z,2026-09-12T06:31:29.087510Z,Sec 4624,Incident-Respon$,CORP.LOCAL,Incident-Respon.corp.local,3 - Network,-,-,-,fe80::c469:7e75:a32:9ce4
+577,2026-09-10T16:03:11.066299Z,2026-09-12T06:28:35.660162Z,Sec 4624,Incident-Respon$,CORP.LOCAL,Incident-Respon.corp.local,3 - Network,-,-,-,10.0.0.4
+357,2026-09-07T23:49:44.020779Z,2026-09-10T15:59:53.906797Z,Sec 4624,SYSTEM,NT AUTHORITY,Incident-Respon,5 - Service,Incident-Respon$,WORKGROUP,-,-
+202,2026-09-11T21:19:46.054558Z,2026-09-12T06:21:51.370098Z,Sec 4624,IR-CLIENT-01$,CORP.LOCAL,Incident-Respon.corp.local,3 - Network,-,-,-,10.0.0.5
+192,2026-09-10T16:00:36.546429Z,2026-09-12T06:23:23.022748Z,Sec 4624,SYSTEM,NT AUTHORITY,Incident-Respon.corp.local,5 - Service,Incident-Respon$,CORP,-,-
+79,2026-09-11T22:14:30.795615Z,2026-09-12T05:44:34.812615Z,Sec 4624,alice,CORP.LOCAL,Incident-Respon.corp.local,3 - Network,-,-,-,10.0.0.5
+79,2026-09-11T20:55:21.433142Z,2026-09-12T05:44:34.868481Z,Sec 4624,tanmayirtargetserver,CORP.LOCAL,Incident-Respon.corp.local,3 - Network,-,-,-,10.0.0.5
+40,2026-09-10T16:01:19.832177Z,2026-09-12T00:00:51.270305Z,Sec 4624,Incident-Respon$,CORP.LOCAL,Incident-Respon.corp.local,3 - Network,-,-,-,-
+11,2026-09-10T16:01:20.204479Z,2026-09-12T02:19:39.941308Z,Sec 4624,tanmayirtargetserver,CORP,Incident-Respon.corp.local,3 - Network,-,-,TSARKAR1,100.16.78.57
+8,2026-09-08T06:49:27.697051Z,2026-09-10T15:49:18.085498Z,Sec 4624,DWM-1,Window Manager,Incident-Respon,2 - Interactive,Incident-Respon$,WORKGROUP,-,-
+6,2026-09-08T09:39:49.243724Z,2026-09-10T15:50:19.571970Z,Sec 4624,DWM-2,Window Manager,Incident-Respon,2 - Interactive,Incident-Respon$,WORKGROUP,-,-
+6,2026-09-08T09:39:42.726815Z,2026-09-10T15:50:16.516455Z,Sec 4624,tanmayirtargetserver,Incident-Respon,Incident-Respon,3 - Network,-,-,TSARKAR1,100.16.78.57
+5,2026-09-11T19:51:49.540043Z,2026-09-12T02:19:42.970684Z,RDS-LSM 25,tanmayirtargetserver,CORP,Incident-Respon.corp.local,-,-,-,-,100.16.78.57
+5,2026-09-11T19:51:48.359530Z,2026-09-12T02:19:42.056966Z,RDS-RCM 1149,tanmayirtargetserver,,Incident-Respon.corp.local,-,-,-,-,100.16.78.57
+5,2026-08-09T06:22:58.336098Z,2026-08-09T06:23:02.293911Z,Sec 4624,SYSTEM,NT AUTHORITY,WIN-RU0C1D034JU,5 - Service,WIN-RU0C1D034JU$,WORKGROUP,-,-
+5,2026-09-11T19:51:49.306812Z,2026-09-12T02:19:42.655924Z,Sec 4778,tanmayirtargetserver,CORP,Incident-Respon.corp.local,-,-,-,TSARKAR1,100.16.78.57
+5,2026-09-10T16:04:17.760398Z,2026-09-12T02:09:01.961067Z,Sec 4779,tanmayirtargetserver,CORP,Incident-Respon.corp.local,-,-,-,TSARKAR1,100.16.78.57
+4,2026-09-08T06:49:27.676222Z,2026-09-10T15:49:17.983423Z,Sec 4624,LOCAL SERVICE,NT AUTHORITY,Incident-Respon,5 - Service,Incident-Respon$,WORKGROUP,-,-
+4,2026-09-08T06:49:27.444849Z,2026-09-10T15:49:17.838733Z,Sec 4624,NETWORK SERVICE,NT AUTHORITY,Incident-Respon,5 - Service,Incident-Respon$,WORKGROUP,-,-
+4,2026-09-08T06:49:27.126914Z,2026-09-10T15:49:17.587517Z,Sec 4624,SYSTEM,NT AUTHORITY,Incident-Respon,0 - System,-,-,-,-
+4,2026-09-08T06:49:27.380988Z,2026-09-10T15:49:17.736204Z,Sec 4624,UMFD-0,Font Driver Host,Incident-Respon,2 - Interactive,Incident-Respon$,WORKGROUP,-,-
+4,2026-09-08T06:49:27.381670Z,2026-09-10T15:49:17.732602Z,Sec 4624,UMFD-1,Font Driver Host,Incident-Respon,2 - Interactive,Incident-Respon$,WORKGROUP,-,-
+4,2026-09-11T19:51:49.893597Z,2026-09-12T01:12:58.265476Z,Sec 4624,tanmayirtargetserver,CORP,Incident-Respon.corp.local,7 - Unlock,Incident-Respon$,CORP,Incident-Respon,100.16.78.57
+3,2026-09-08T09:39:52.736701Z,2026-09-10T15:50:20.443067Z,RDS-LSM 21,tanmayirtargetserver,Incident-Respon,Incident-Respon,-,-,-,-,100.16.78.57
+3,2026-09-08T09:39:49.201351Z,2026-09-10T15:50:19.527614Z,Sec 4624,UMFD-2,Font Driver Host,Incident-Respon,2 - Interactive,Incident-Respon$,WORKGROUP,-,-
+3,2026-09-08T09:39:49.931261Z,2026-09-10T15:50:20.202097Z,Sec 4624,tanmayirtargetserver,Incident-Respon,Incident-Respon,10 - RemoteInteractive,Incident-Respon$,WORKGROUP,Incident-Respon,100.16.78.57
+2,2026-08-09T06:09:01.573068Z,2026-08-09T06:22:41.810838Z,RDS-LSM 21,Administrator,WIN-RU0C1D034JU,WIN-RU0C1D034JU,-,-,-,-,LOCAL
+2,2026-09-10T16:00:37.076701Z,2026-09-10T16:00:37.076747Z,Sec 4624,DWM-1,Window Manager,Incident-Respon.corp.local,2 - Interactive,Incident-Respon$,CORP,-,-
+2,2026-09-10T16:01:27.410511Z,2026-09-10T16:01:27.410559Z,Sec 4624,DWM-2,Window Manager,Incident-Respon.corp.local,2 - Interactive,Incident-Respon$,CORP,-,-
+2,2026-09-10T16:00:36.643240Z,2026-09-10T16:00:36.643277Z,Sec 4624,UMFD-0,Font Driver Host,Incident-Respon.corp.local,2 - Interactive,Incident-Respon$,CORP,-,-
+2,2026-09-10T16:00:36.642577Z,2026-09-10T16:00:36.642618Z,Sec 4624,UMFD-1,Font Driver Host,Incident-Respon.corp.local,2 - Interactive,Incident-Respon$,CORP,-,-
+2,2026-09-10T16:01:27.242643Z,2026-09-10T16:01:27.242683Z,Sec 4624,UMFD-2,Font Driver Host,Incident-Respon.corp.local,2 - Interactive,Incident-Respon$,CORP,-,-
+1,2026-09-10T16:03:12.557614Z,2026-09-10T16:03:12.557614Z,RDS-LSM 21,tanmayirtargetserver,CORP,Incident-Respon.corp.local,-,-,-,-,100.16.78.57
+1,2026-09-11T21:19:51.111636Z,2026-09-11T21:19:51.111636Z,Sec 4624,IR-CLIENT-01$,CORP.LOCAL,Incident-Respon.corp.local,3 - Network,-,-,-,-
+1,2026-09-10T16:00:36.866770Z,2026-09-10T16:00:36.866770Z,Sec 4624,LOCAL SERVICE,NT AUTHORITY,Incident-Respon.corp.local,5 - Service,Incident-Respon$,CORP,-,-
+1,2026-09-10T16:00:36.728564Z,2026-09-10T16:00:36.728564Z,Sec 4624,NETWORK SERVICE,NT AUTHORITY,Incident-Respon.corp.local,5 - Service,Incident-Respon$,CORP,-,-
+1,2026-09-10T16:00:34.564829Z,2026-09-10T16:00:34.564829Z,Sec 4624,SYSTEM,NT AUTHORITY,Incident-Respon.corp.local,0 - System,-,-,-,-
+1,2026-09-11T22:14:31.646643Z,2026-09-11T22:14:31.646643Z,Sec 4624,alice,CORP.LOCAL,Incident-Respon.corp.local,3 - Network,-,-,-,-
+1,2026-09-10T16:03:11.906576Z,2026-09-10T16:03:11.906576Z,Sec 4624,tanmayirtargetserver,CORP,Incident-Respon.corp.local,10 - RemoteInteractive,Incident-Respon$,CORP,Incident-Respon,100.16.78.57
+1,2026-09-11T21:26:38.144887Z,2026-09-11T21:26:38.144887Z,Sec 4624,tanmayirtargetserver,CORP.LOCAL,Incident-Respon.corp.local,3 - Network,-,-,-,-
+1,2026-09-08T10:19:58.850227Z,2026-09-08T10:19:58.850227Z,Sec 4779,tanmayirtargetserver,Incident-Respon,Incident-Respon,-,-,-,TSARKAR1,100.16.78.57

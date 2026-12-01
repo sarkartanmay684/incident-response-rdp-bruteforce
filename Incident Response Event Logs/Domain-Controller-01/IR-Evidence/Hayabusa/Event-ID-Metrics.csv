@@ -1,0 +1,300 @@
+Total,%,Channel,ID,Event
+8309,11.8%,Sec,4673,Privileged service called
+7191,10.2%,Sec,4624,Logon success
+7191,10.2%,Sec,4627,Unknown
+7141,10.1%,Sec,4688,Process created
+6891,9.8%,Sec,4672,Admin logon
+6587,9.3%,Sec,4634,Account logoff
+5690,8.1%,Sec,4776,DC attempted to validate account credentials
+5167,7.3%,Sec,4625,Logon failure
+3676,5.2%,Sec,4907,Auditing settings on object changed
+1977,2.8%,RDS-RCM,261,Unknown
+1812,2.6%,Sys,7036,The service entered the running/stopped state
+845,1.2%,Sec,4662,Object operation performed
+572,0.8%,Sec,4702,Scheduled task updated
+556,0.8%,Sec,4985,State of transaction changed
+523,0.7%,Sec,4945,Rule listed when firewall started
+464,0.7%,Sec,4674,Privileged object operation attempt
+431,0.6%,Sec,4798,Unknown
+398,0.6%,RDP-CoreTS,148,Unknown
+395,0.6%,RDP-CoreTS,72,Unknown
+355,0.5%,Sec,5379,Unknown
+295,0.4%,Sec,4799,Unknown
+263,0.4%,Sec,4957,Firewall did not apply rule
+226,0.3%,Sec,4946,Rule added to firewall exception list
+188,0.3%,App,16384,Unknown
+187,0.3%,App,16394,Unknown
+118,0.2%,RDP-CoreTS,102,Unknown
+118,0.2%,RDP-CoreTS,103,Unknown
+118,0.2%,RDP-CoreTS,131,Unknown
+118,0.2%,RDP-CoreTS,141,Unknown
+118,0.2%,RDP-CoreTS,145,Unknown
+118,0.2%,RDP-CoreTS,229,Unknown
+118,0.2%,RDP-CoreTS,65,Unknown
+111,0.2%,Sec,4769,Kerberos service ticket requested
+84,0.1%,Sec,4663,Object access attempt
+65,0.1%,Sec,4697,Service installed
+64,0.1%,RDP-CoreTS,143,Unknown
+62,0.1%,Sys,6,New kernel filter driver
+61,0.1%,RDP-CoreTS,226,Unknown
+60,0.1%,RDP-CoreTS,142,Unknown
+60,0.1%,Sec,4947,Rule modified in firewall exception list
+57,0.1%,Sys,16,Kerberos key integrity
+55,0.1%,Sec,5061,Cryptographic operation
+51,0.1%,Sec,5058,Key file operation
+50,0.1%,Sec,4622,LSA loaded security package
+45,0.1%,RDP-CoreTS,132,Unknown
+45,0.1%,RDS-LSM,34,Unknown
+44,0.1%,Sec,4948,Rule deleted from firewall exception list
+43,0.1%,Sec,4648,Explicit logon
+43,0.1%,Sec,4768,Kerberos authentication ticket (TGT) requested
+42,0.1%,Sys,7040,Service start type changed
+41,0.1%,Sec,4735,Security-enabled local group changed
+40,0.1%,Sec,4611,A trusted logon process has been registered with the Local Security Authority
+32,0.0%,RDP-CoreTS,144,Unknown
+31,0.0%,Sec,6416,Unknown
+27,0.0%,Sec,4738,User account changed
+26,0.0%,Sys,36874,Unknown
+25,0.0%,Sys,1,Unknown
+24,0.0%,Sys,10016,Unknown
+23,0.0%,Sec,5059,Key migration operation
+21,0.0%,App,0,Unknown
+19,0.0%,Sys,24,Unknown
+18,0.0%,App,1034,Unknown
+18,0.0%,Sys,44,Unknown
+16,0.0%,RDP-CoreTS,139,Unknown
+16,0.0%,Sec,4614,LSA loaded notification package
+16,0.0%,Sec,4731,Security-enabled local group created
+16,0.0%,Sec,4737,Security-enabled global group changed
+16,0.0%,Sys,19,Windows Update Installed
+16,0.0%,Sys,43,Unknown
+15,0.0%,Sec,4732,Member added to security-enabled local group
+15,0.0%,Sec,4953,Firewall rule could not be parsed
+14,0.0%,App,1003,Unknown
+14,0.0%,RDS-LSM,40,Unknown
+14,0.0%,Sec,4698,Scheduled task created
+13,0.0%,Sec,4616,System time changed
+13,0.0%,Sys,16403,Unknown
+13,0.0%,Sys,16977,Unknown
+12,0.0%,App,1001,Unknown
+12,0.0%,Sec,4770,Kerberos service ticket renewed
+11,0.0%,Sec,4727,Security-enabled global group created
+11,0.0%,Sys,32,Unknown
+10,0.0%,App,16388,Unknown
+10,0.0%,App,8230,Unknown
+10,0.0%,Sec,4742,Computer account changed
+10,0.0%,Sys,13,Unknown
+10,0.0%,Sys,18,Unknown
+10,0.0%,Sys,20,Unknown
+10,0.0%,Sys,50036,Unknown
+10,0.0%,Sys,55,Unknown
+10,0.0%,Sys,98,Unknown
+9,0.0%,RDP-CoreTS,135,Unknown
+9,0.0%,Sec,4755,Security-enabled universal group changed
+9,0.0%,Sys,6013,Unknown
+9,0.0%,Sys,7045,New windows service
+8,0.0%,App,1033,Unknown
+8,0.0%,App,9027,Unknown
+8,0.0%,RDS-LSM,24,Session disconnected
+8,0.0%,RDS-LSM,32,Unknown
+8,0.0%,Sec,4724,Account password reset attempt
+8,0.0%,Sys,3,Unknown
+7,0.0%,RDP-CoreTS,140,Unknown
+7,0.0%,RDS-LSM,54,Unknown
+7,0.0%,Sec,4717,System security access granted to an account
+6,0.0%,App,1000,Unknown
+6,0.0%,App,8224,Unknown
+6,0.0%,App,900,Unknown
+6,0.0%,RDS-LSM,21,Shell start notification received
+6,0.0%,RDS-LSM,22,Unknown
+6,0.0%,RDS-LSM,41,Unknown
+6,0.0%,RDS-LSM,42,Unknown
+6,0.0%,Sec,4699,Scheduled task deleted
+6,0.0%,Sec,4722,User account enabled
+6,0.0%,Sec,4739,Domain policy changed
+6,0.0%,Sec,4779,Window station session disconnected
+6,0.0%,Sec,4800,Computer locked
+6,0.0%,Sys,12,Unknown
+6,0.0%,Sys,15,Unknown
+6,0.0%,Sys,35,Unknown
+6,0.0%,Sys,36,Unknown
+6,0.0%,Sys,37,Unknown
+5,0.0%,App,1531,Unknown
+5,0.0%,App,1532,Unknown
+5,0.0%,App,4625,Unknown
+5,0.0%,App,5615,Unknown
+5,0.0%,App,5617,Unknown
+5,0.0%,App,6000,Unknown
+5,0.0%,App,903,Unknown
+5,0.0%,RDS-LSM,23,Session logoff
+5,0.0%,RDS-LSM,25,Unknown
+5,0.0%,RDS-RCM,1149,User authentication
+5,0.0%,Sec,1100,Event logging service shutdown
+5,0.0%,Sec,4608,Windows startup
+5,0.0%,Sec,4610,LSA loaded an authentication package
+5,0.0%,Sec,4696,Primary token assigned to process
+5,0.0%,Sec,4720,User account created
+5,0.0%,Sec,4778,Window station session reconnected
+5,0.0%,Sec,4826,Unknown
+5,0.0%,Sec,4902,Per-user audit policy table created
+5,0.0%,Sec,4944,Active policy when firewall started
+5,0.0%,Sec,4956,Firewall changed active profile
+5,0.0%,Sec,5024,Firewall service started
+5,0.0%,Sec,5033,Firewall driver started
+5,0.0%,Sec,6417,Unknown
+5,0.0%,Sys,10148,Unknown
+5,0.0%,Sys,10149,Unknown
+5,0.0%,Sys,1074,Unknown
+5,0.0%,Sys,109,Unknown
+5,0.0%,Sys,11,Unknown
+5,0.0%,Sys,14,Unknown
+5,0.0%,Sys,153,Unknown
+5,0.0%,Sys,16962,Unknown
+5,0.0%,Sys,16983,Unknown
+5,0.0%,Sys,172,Unknown
+5,0.0%,Sys,238,Unknown
+5,0.0%,Sys,25,Unknown
+5,0.0%,Sys,262,Unknown
+5,0.0%,Sys,27,KDC encryption type configuration
+5,0.0%,Sys,285,Unknown
+5,0.0%,Sys,286,Unknown
+5,0.0%,Sys,289,Unknown
+5,0.0%,Sys,290,Unknown
+5,0.0%,Sys,370,Unknown
+5,0.0%,Sys,379,Unknown
+5,0.0%,Sys,46,Unknown
+5,0.0%,Sys,50037,Unknown
+5,0.0%,Sys,50103,Unknown
+5,0.0%,Sys,50104,Unknown
+5,0.0%,Sys,50105,Unknown
+5,0.0%,Sys,50106,Unknown
+5,0.0%,Sys,51046,Unknown
+5,0.0%,Sys,51047,Unknown
+5,0.0%,Sys,6005,Unknown
+5,0.0%,Sys,6006,Unknown
+5,0.0%,Sys,6009,Unknown
+5,0.0%,Sys,6148,Unknown
+5,0.0%,Sys,7026,Windows service fail or crash
+4,0.0%,App,102,Unknown
+4,0.0%,App,105,Unknown
+4,0.0%,App,1704,Unknown
+4,0.0%,App,4202,Unknown
+4,0.0%,Sec,4647,User initiated logoff
+4,0.0%,Sec,4701,Scheduled task disabled
+4,0.0%,Sec,4718,System security access removed from an account
+4,0.0%,Sec,4754,Security-enabled universal group created
+4,0.0%,Sec,4801,Computer unlocked
+4,0.0%,Sec,5038,Code Integrity invalid file hash
+4,0.0%,Sys,1025,Unknown
+4,0.0%,Sys,1282,Unknown
+4,0.0%,Sys,51057,Unknown
+4,0.0%,Sys,7001,Unknown
+4,0.0%,Sys,7002,Unknown
+3,0.0%,App,1008,Unknown
+3,0.0%,App,1066,Unknown
+3,0.0%,App,12288,Unknown
+3,0.0%,App,12289,Unknown
+3,0.0%,App,258,Unknown
+3,0.0%,App,301,Unknown
+3,0.0%,App,4111,Unknown
+3,0.0%,App,902,Unknown
+3,0.0%,RDP-CoreTS,100,Unknown
+3,0.0%,RDP-CoreTS,101,Unknown
+3,0.0%,RDP-CoreTS,104,Unknown
+3,0.0%,RDP-CoreTS,130,Unknown
+3,0.0%,RDP-CoreTS,162,Unknown
+3,0.0%,RDP-CoreTS,168,Unknown
+3,0.0%,RDP-CoreTS,169,Unknown
+3,0.0%,RDP-CoreTS,33,Unknown
+3,0.0%,RDP-CoreTS,66,Unknown
+3,0.0%,RDP-CoreTS,71,Unknown
+3,0.0%,RDP-CoreTS,98,Unknown
+3,0.0%,Sec,4728,Member added to security-enabled global group
+3,0.0%,Sec,4793,Password policy checking API called
+3,0.0%,Sys,1014,Unknown
+3,0.0%,Sys,104,Event log cleared
+3,0.0%,Sys,14531,Unknown
+3,0.0%,Sys,14533,Unknown
+3,0.0%,Sys,15007,Unknown
+3,0.0%,Sys,15008,Unknown
+3,0.0%,Sys,1808,Unknown
+2,0.0%,App,10000,Unknown
+2,0.0%,App,10001,Unknown
+2,0.0%,App,256,Unknown
+2,0.0%,App,300,Unknown
+2,0.0%,App,302,Unknown
+2,0.0%,App,325,Unknown
+2,0.0%,App,326,Unknown
+2,0.0%,App,6005,Unknown
+2,0.0%,App,6006,Unknown
+2,0.0%,App,8197,Unknown
+2,0.0%,Sec,4741,Computer account created
+2,0.0%,Sec,4756,Member added to security-enabled universal group
+2,0.0%,Sec,4954,Firewall Group Policy settings changed New settings applied
+2,0.0%,Sys,1056,Unknown
+2,0.0%,Sys,1502,Unknown
+2,0.0%,Sys,1800,Unknown
+2,0.0%,Sys,20003,Unknown
+2,0.0%,Sys,4,Unknown
+2,0.0%,Sys,7043,Unknown
+1,0.0%,App,10005,Unknown
+1,0.0%,App,10010,Unknown
+1,0.0%,App,1016,Unknown
+1,0.0%,App,1023,Unknown
+1,0.0%,App,12304,Unknown
+1,0.0%,App,12307,Unknown
+1,0.0%,App,12311,Unknown
+1,0.0%,App,15,Unknown
+1,0.0%,App,1500,Unknown
+1,0.0%,App,20481,Unknown
+1,0.0%,App,20482,Unknown
+1,0.0%,App,20488,Unknown
+1,0.0%,App,20489,Unknown
+1,0.0%,App,4108,Unknown
+1,0.0%,App,4109,Unknown
+1,0.0%,App,4112,Unknown
+1,0.0%,App,4113,Unknown
+1,0.0%,App,5,Unknown
+1,0.0%,App,6,Unknown
+1,0.0%,App,6001,Unknown
+1,0.0%,App,6004,Unknown
+1,0.0%,App,67,Unknown
+1,0.0%,App,68,Unknown
+1,0.0%,App,70,Unknown
+1,0.0%,App,700,Unknown
+1,0.0%,App,701,Unknown
+1,0.0%,App,8225,Unknown
+1,0.0%,RDP-CoreTS,107,Unknown
+1,0.0%,RDP-CoreTS,97,Unknown
+1,0.0%,RDS-LSM,17,Unknown
+1,0.0%,Sec,1102,Audit log cleared
+1,0.0%,Sec,4700,Scheduled task enabled
+1,0.0%,Sec,4713,Kerberos policy changed
+1,0.0%,Sec,4725,User account disabled
+1,0.0%,Sec,4726,User account deleted
+1,0.0%,Sec,4733,Member removed from security-enabled local group
+1,0.0%,Sec,4781,Account name changed
+1,0.0%,Sys,10154,Unknown
+1,0.0%,Sys,1027,Unknown
+1,0.0%,Sys,1034,Unknown
+1,0.0%,Sys,1281,Unknown
+1,0.0%,Sys,139,Unknown
+1,0.0%,Sys,143,Unknown
+1,0.0%,Sys,144,Unknown
+1,0.0%,Sys,1501,Unknown
+1,0.0%,Sys,16401,Unknown
+1,0.0%,Sys,16413,Unknown
+1,0.0%,Sys,16647,Unknown
+1,0.0%,Sys,16648,Unknown
+1,0.0%,Sys,16937,Unknown
+1,0.0%,Sys,16993,Unknown
+1,0.0%,Sys,1801,Unknown
+1,0.0%,Sys,2,Unknown
+1,0.0%,Sys,2004,Unknown
+1,0.0%,Sys,22,Unknown
+1,0.0%,Sys,28,Unknown
+1,0.0%,Sys,519,Unknown
+1,0.0%,Sys,5823,Unknown
+1,0.0%,Sys,5836,Unknown
+1,0.0%,Sys,6011,Unknown
+1,0.0%,Sys,6038,Unknown
