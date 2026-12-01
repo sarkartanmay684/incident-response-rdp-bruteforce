@@ -1,0 +1,267 @@
+﻿Volatility 3 Framework 2.28.0
+
+PID	Process	Args
+
+4	System	-
+96	Registry	-
+496	smss.exe	-
+668	csrss.exe	%SystemRoot%\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,20480,768 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16
+736	wininit.exe	-
+752	csrss.exe	-
+800	winlogon.exe	-
+872	services.exe	C:\Windows\system32\services.exe
+880	lsass.exe	C:\Windows\system32\lsass.exe
+1008	svchost.exe	C:\Windows\system32\svchost.exe -k DcomLaunch -p
+1016	fontdrvhost.ex	"fontdrvhost.exe"
+260	fontdrvhost.ex	"fontdrvhost.exe"
+632	svchost.exe	C:\Windows\system32\svchost.exe -k RPCSS -p
+1040	svchost.exe	C:\Windows\system32\svchost.exe -k DcomLaunch -p -s LSM
+1088	dwm.exe	"dwm.exe"
+1096	LogonUI.exe	"LogonUI.exe" /flags:0x2 /state0:0xa3bd3855 /state1:0x41c64e6d
+1236	svchost.exe	C:\Windows\system32\svchost.exe -k NetworkService -p
+1244	svchost.exe	-
+1260	svchost.exe	C:\Windows\system32\svchost.exe -k appmodel -p -s StateRepository
+1312	svchost.exe	-
+1320	svchost.exe	-
+1328	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s nsi
+1364	svchost.exe	-
+1452	svchost.exe	-
+1468	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p -s TimeBrokerSvc
+1504	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p -s AppIDSvc
+1604	svchost.exe	C:\Windows\system32\svchost.exe -k NetworkService -p
+1708	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s Schedule
+1764	svchost.exe	-
+1776	svchost.exe	C:\Windows\system32\svchost.exe -k UserProfileService -p -s ProfSvc
+1788	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p -s Dhcp
+1864	svchost.exe	C:\Windows\System32\svchost.exe -k netprofm -p -s netprofm
+1984	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s UserManager
+2032	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNoNetworkFirewall -p
+516	svchost.exe	C:\Windows\system32\svchost.exe -k ICService -p -s vmicheartbeat
+1408	svchost.exe	-
+776	svchost.exe	-
+2092	svchost.exe	-
+2144	taskhostw.exe	taskhostw.exe ExploitGuardPolicy
+2324	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p -s EventLog
+2384	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s FontCache
+2440	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceHttp -p
+2460	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceRedirectionGuard -p -s EventSystem
+2496	svchost.exe	-
+2504	svchost.exe	C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p -s SysMain
+2680	svchost.exe	-
+2704	MemCompression	-
+2744	svchost.exe	C:\Windows\System32\svchost.exe -k NetworkService -s TermService
+2788	svchost.exe	-
+2856	svchost.exe	-
+2888	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p
+2948	svchost.exe	-
+3012	svchost.exe	-
+2776	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p -s DusmSvc
+3076	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p -s Wcmsvc
+3200	svchost.exe	-
+3212	svchost.exe	-
+3288	svchost.exe	-
+3392	spoolsv.exe	C:\Windows\System32\spoolsv.exe
+3452	svchost.exe	-
+3468	svchost.exe	C:\Windows\system32\svchost.exe -k osprivacy -p -s camsvc
+3496	svchost.exe	C:\Windows\System32\svchost.exe -k utcsvc -p
+3532	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNoNetwork -p -s DPS
+3600	MpDefenderCore	"C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26080.3-0\MpDefenderCoreService.exe"
+3608	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s LanmanServer
+3624	svchost.exe	-
+3636	WaAppAgent.exe	C:\WindowsAzure\Packages\WaAppAgent.exe
+3668	MsMpEng.exe	"C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26080.3-0\MsMpEng.exe"
+3676	svchost.exe	-
+3712	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s Winmgmt
+3720	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s WpnService
+3728	WindowsAzureGu	C:\WindowsAzure\Packages\WindowsAzureGuestAgent.exe
+4036	svchost.exe	-
+4520	AggregatorHost	AggregatorHost.exe
+4936	svchost.exe	C:\Windows\System32\svchost.exe -k NetworkService -p
+4316	svchost.exe	-
+4616	NisSrv.exe	"C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26080.3-0\NisSrv.exe"
+5600	svchost.exe	-
+5808	svchost.exe	-
+5228	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p
+5764	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s CDPSvc
+1280	svchost.exe	C:\Windows\system32\svchost.exe -k InvSvcGroup -p -s InventorySvc
+5404	svchost.exe	C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p -s PcaSvc
+3312	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s UsoSvc
+3780	svchost.exe	-
+6020	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p -s wscsvc
+6116	SearchIndexer.	C:\Windows\system32\SearchIndexer.exe /Embedding
+2220	csrss.exe	%SystemRoot%\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,20480,768 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16
+2188	winlogon.exe	winlogon.exe {F42081D0-38DA-474C-B82E-1D713CAA0000}
+1076	fontdrvhost.ex	"fontdrvhost.exe"
+1524	dwm.exe	"dwm.exe"
+4472	svchost.exe	-
+5944	rdpclip.exe	rdpclip
+1200	sihost.exe	sihost.exe
+5340	svchost.exe	C:\Windows\system32\svchost.exe -k UnistackSvcGroup -s CDPUserSvc
+5708	svchost.exe	-
+3620	svchost.exe	C:\Windows\system32\svchost.exe -k UnistackSvcGroup -s WpnUserService
+3836	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p
+3740	taskhostw.exe	taskhostw.exe {222A245B-E637-4AE9-A93F-A59CA119A75E}
+5976	userinit.exe	-
+6208	explorer.exe	C:\Windows\Explorer.EXE
+6240	ShellHost.exe	"C:\Windows\System32\ShellHost.exe"
+6496	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s Appinfo
+6560	svchost.exe	C:\Windows\system32\svchost.exe -k ClipboardSvcGroup -p -s cbdhsvc
+6680	CrossDeviceRes	-
+6936	StartMenuExper	"C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe" -ServerName:FullTrustApp.AppXykjsye98af63ez2annt9djke8trg8stn.mca
+6952	SearchHost.exe	"C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe" -ServerName:CortanaUI.AppXstmwaab17q5s3y22tp6apqz7a45vwv65.mca
+7132	RuntimeBroker.	-
+6184	svchost.exe	-
+6720	Widgets.exe	"C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience_526.21100.40.0_x64__cw5n1h2txyewy\Dashboard\Widgets.exe" -ServerName:Microsoft.Windows.DashboardServer
+7296	svchost.exe	-
+8048	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --embedded-browser-webview=1 --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --user-data-dir="C:\Users\tanmayirtargetclient\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --noerrdialogs --disable-features=msSmartScreenProtection --edge-webview-enable-mojo-ipcz --enable-features=msEdgeFluentOverlayScrollbar --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version 152.0.4191.66)" --lang=en-US --mojo-named-platform-channel-pipe=6952.8024.10663617053866410102 /pfhostedapp:c6d9249b7c55b2e6f4da9dd18004d75735df1dc6
+8104	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=crashpad-handler --user-data-dir=C:\Users\tanmayirtargetclient\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView /prefetch:4 /pfhostedapp:c6d9249b7c55b2e6f4da9dd18004d75735df1dc6 --monitor-self-annotation=ptype=crashpad-handler --database=C:\Users\tanmayirtargetclient\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView\Crashpad --annotation=IsOfficialBuild=1 --annotation=channel= --annotation=chromium-version=152.0.7977.83 "--annotation=exe=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --annotation=plat=Win64 "--annotation=prod=Edge WebView2" --annotation=ver=152.0.4191.66 --initial-client-data=0x16c,0x170,0x174,0x148,0x1a8,0x7ffd0001e2a0,0x7ffd0001e2b0,0x7ffd0001e2c0
+7460	ctfmon.exe	/QuitInfo:000000000000033C;0000000000000340; 
+7512	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --noerrdialogs --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version 152.0.4191.66)" --user-data-dir="C:\Users\tanmayirtargetclient\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --embedded-browser-webview=1 --startup-read-main-dll --metrics-shmem-handle=1960,i,3489269048066528785,2515894714812671928,524288 --field-trial-handle=2112,i,12491730562904739877,10864158803381532100,262144 --enable-features=msEdgeFluentOverlayScrollbar --disable-features=msSmartScreenProtection --variations-seed-version --pseudonymization-salt-handle=2116,i,11917651674381807875,8264186581935607402,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2192 /prefetch:11 /pfhostedapp:c6d9249b7c55b2e6f4da9dd18004d75735df1dc6
+7768	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=gpu-process --noerrdialogs --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version 152.0.4191.66)" --user-data-dir="C:\Users\tanmayirtargetclient\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --embedded-browser-webview=1 --gpu-preferences=WAAAAAAAAADgAAAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --startup-read-main-dll --metrics-shmem-handle=1800,i,16535647777630793328,18384755774945090307,262144 --field-trial-handle=2112,i,12491730562904739877,10864158803381532100,262144 --enable-features=msEdgeFluentOverlayScrollbar --disable-features=msSmartScreenProtection --variations-seed-version --pseudonymization-salt-handle=2116,i,11917651674381807875,8264186581935607402,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2108 /prefetch:2 /pfhostedapp:c6d9249b7c55b2e6f4da9dd18004d75735df1dc6
+2208	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --noerrdialogs --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version 152.0.4191.66)" --user-data-dir="C:\Users\tanmayirtargetclient\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --embedded-browser-webview=1 --startup-read-main-dll --metrics-shmem-handle=2580,i,2896405097392135374,15638912075244038934,524288 --field-trial-handle=2112,i,12491730562904739877,10864158803381532100,262144 --enable-features=msEdgeFluentOverlayScrollbar --disable-features=msSmartScreenProtection --variations-seed-version --pseudonymization-salt-handle=2116,i,11917651674381807875,8264186581935607402,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2592 /prefetch:13 /pfhostedapp:c6d9249b7c55b2e6f4da9dd18004d75735df1dc6
+2492	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=renderer --noerrdialogs --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version 152.0.4191.66)" --user-data-dir="C:\Users\tanmayirtargetclient\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --embedded-browser-webview=1 --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags --device-scale-factor=1.5 --num-raster-threads=1 --renderer-client-id=5 --launch-time-ticks=232290672 --ram-no-pressure-read-main-dll --metrics-shmem-handle=3664,i,15812171070391546085,16929735682449295883,2097152 --field-trial-handle=2112,i,12491730562904739877,10864158803381532100,262144 --enable-features=msEdgeFluentOverlayScrollbar --disable-features=msSmartScreenProtection --variations-seed-version --pseudonymization-salt-handle=2116,i,11917651674381807875,8264186581935607402,4 --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=3672 /pfhostedapp:c6d9249b7c55b2e6f4da9dd18004d75735df1dc6 /prefetch:1
+1380	WidgetService.	-
+8580	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcsRedirectionGuard -p -s lfsvc
+9028	SecurityHealth	"C:\Windows\System32\SecurityHealthSystray.exe" 
+9044	SecurityHealth	C:\Windows\system32\SecurityHealthService.exe
+9008	msedge.exe	-
+6580	taskhostw.exe	taskhostw.exe $(Arg0)
+3880	svchost.exe	-
+9984	csrss.exe	-
+8132	winlogon.exe	winlogon.exe {F4203F18-5980-403F-A4D7-C6481AB20000}
+7580	fontdrvhost.ex	"fontdrvhost.exe"
+8820	dwm.exe	"dwm.exe"
+5644	rdpclip.exe	-
+10124	sihost.exe	sihost.exe
+5008	svchost.exe	C:\Windows\system32\svchost.exe -k UnistackSvcGroup -s CDPUserSvc
+4168	svchost.exe	-
+3284	svchost.exe	-
+2828	taskhostw.exe	taskhostw.exe {222A245B-E637-4AE9-A93F-A59CA119A75E}
+9864	userinit.exe	-
+9948	ShellHost.exe	"C:\Windows\System32\ShellHost.exe"
+2472	explorer.exe	"C:\Windows\Explorer.EXE" /NoUACCheck
+1256	CrossDeviceRes	-
+2964	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p -s WdiSystemHost
+3196	svchost.exe	-
+10440	SearchHost.exe	"C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe" -ServerName:CortanaUI.AppXstmwaab17q5s3y22tp6apqz7a45vwv65.mca
+10496	RuntimeBroker.	-
+10532	svchost.exe	-
+10804	StartMenuExper	-
+11012	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --embedded-browser-webview=1 --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --user-data-dir="C:\Users\tanmayirtargetserver\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --noerrdialogs --disable-features=msSmartScreenProtection --edge-webview-enable-mojo-ipcz --enable-features=msEdgeFluentOverlayScrollbar --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version )" --lang=en-US --mojo-named-platform-channel-pipe=10440.10948.10487696201905072210 /pfhostedapp:e63c0160f24e5801c811a5f06997b60541912ce5
+11076	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=crashpad-handler --user-data-dir=C:\Users\tanmayirtargetserver\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView /prefetch:4 /pfhostedapp:e63c0160f24e5801c811a5f06997b60541912ce5 --monitor-self-annotation=ptype=crashpad-handler --database=C:\Users\tanmayirtargetserver\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView\Crashpad --annotation=IsOfficialBuild=1 --annotation=channel= --annotation=chromium-version=152.0.7977.83 "--annotation=exe=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --annotation=plat=Win64 "--annotation=prod=Edge WebView2" --annotation=ver=152.0.4191.66 --initial-client-data=0x16c,0x170,0x174,0x148,0x1ac,0x7ffd0001e2a0,0x7ffd0001e2b0,0x7ffd0001e2c0
+10380	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --noerrdialogs --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version )" --user-data-dir="C:\Users\tanmayirtargetserver\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --embedded-browser-webview=1 --startup-read-main-dll --metrics-shmem-handle=1840,i,2980301416972601506,12502287044424612371,524288 --field-trial-handle=2120,i,11511709853418162576,17089352962269047416,262144 --enable-features=msEdgeFluentOverlayScrollbar --disable-features=msSmartScreenProtection --variations-seed-version --pseudonymization-salt-handle=2128,i,17170691915738032583,1880224928501055831,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2220 /prefetch:11 /pfhostedapp:e63c0160f24e5801c811a5f06997b60541912ce5
+10388	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=gpu-process --noerrdialogs --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version )" --user-data-dir="C:\Users\tanmayirtargetserver\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --embedded-browser-webview=1 --gpu-preferences=WAAAAAAAAADgAAAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --startup-read-main-dll --metrics-shmem-handle=1724,i,13663918643510191231,1264850323833705514,262144 --field-trial-handle=2120,i,11511709853418162576,17089352962269047416,262144 --enable-features=msEdgeFluentOverlayScrollbar --disable-features=msSmartScreenProtection --variations-seed-version --pseudonymization-salt-handle=2128,i,17170691915738032583,1880224928501055831,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2116 /prefetch:2 /pfhostedapp:e63c0160f24e5801c811a5f06997b60541912ce5
+10860	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --noerrdialogs --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version )" --user-data-dir="C:\Users\tanmayirtargetserver\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --embedded-browser-webview=1 --startup-read-main-dll --metrics-shmem-handle=2532,i,7348012819418437305,10282731106332107162,524288 --field-trial-handle=2120,i,11511709853418162576,17089352962269047416,262144 --enable-features=msEdgeFluentOverlayScrollbar --disable-features=msSmartScreenProtection --variations-seed-version --pseudonymization-salt-handle=2128,i,17170691915738032583,1880224928501055831,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2572 /prefetch:13 /pfhostedapp:e63c0160f24e5801c811a5f06997b60541912ce5
+1112	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=renderer --noerrdialogs --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version )" --user-data-dir="C:\Users\tanmayirtargetserver\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --embedded-browser-webview=1 --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags --device-scale-factor=1.5 --num-raster-threads=1 --renderer-client-id=5 --launch-time-ticks=403001898 --ram-no-pressure-read-main-dll --metrics-shmem-handle=3400,i,9557953067620269945,11412567601837732314,2097152 --field-trial-handle=2120,i,11511709853418162576,17089352962269047416,262144 --enable-features=msEdgeFluentOverlayScrollbar --disable-features=msSmartScreenProtection --variations-seed-version --pseudonymization-salt-handle=2128,i,17170691915738032583,1880224928501055831,4 --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=3408 /pfhostedapp:e63c0160f24e5801c811a5f06997b60541912ce5 /prefetch:1
+7936	ctfmon.exe	/QuitInfo:000000000000037C;0000000000000390; 
+12332	svchost.exe	-
+12756	UserOOBEBroker	C:\Windows\System32\oobe\UserOOBEBroker.exe -Embedding
+13128	SecurityHealth	"C:\Windows\System32\SecurityHealthSystray.exe" 
+5072	svchost.exe	-
+8292	OneDriveSetup.	-
+7592	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --embedded-browser-webview=1 --webview-exe-name=Widgets.exe --webview-exe-version=526.21100.10.0 --user-data-dir="C:\Users\tanmayirtargetclient\AppData\Local\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\LocalState\EBWebView" --noerrdialogs --disk-cache-size=52428800 --edge-webview-is-background --lang=en-US --mojo-named-platform-channel-pipe=6720.7400.13966333341652396746 /pfhostedapp:16d66c3fdae9aff16019ae6098e2a671b0513d55
+9056	msedgewebview2	-
+7444	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=gpu-process --noerrdialogs --user-data-dir="C:\Users\tanmayirtargetclient\AppData\Local\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=Widgets.exe --webview-exe-version=526.21100.10.0 --embedded-browser-webview=1 --gpu-preferences=WAAAAAAAAADgAAAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --startup-read-main-dll --metrics-shmem-handle=1612,i,678743707931111563,9880490056256186691,262144 --field-trial-handle=1968,i,9340162491768191161,9854723352151935107,262144 --variations-seed-version --pseudonymization-salt-handle=1976,i,10129914958374300994,4702773526486824245,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=1964 /prefetch:2 /pfhostedapp:16d66c3fdae9aff16019ae6098e2a671b0513d55
+6204	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --noerrdialogs --user-data-dir="C:\Users\tanmayirtargetclient\AppData\Local\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=Widgets.exe --webview-exe-version=526.21100.10.0 --embedded-browser-webview=1 --startup-read-main-dll --metrics-shmem-handle=1756,i,1957081651809492101,4019390991058592288,524288 --field-trial-handle=1968,i,9340162491768191161,9854723352151935107,262144 --variations-seed-version --pseudonymization-salt-handle=1976,i,10129914958374300994,4702773526486824245,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2184 /prefetch:11 /pfhostedapp:16d66c3fdae9aff16019ae6098e2a671b0513d55
+12456	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --noerrdialogs --user-data-dir="C:\Users\tanmayirtargetclient\AppData\Local\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=Widgets.exe --webview-exe-version=526.21100.10.0 --embedded-browser-webview=1 --startup-read-main-dll --metrics-shmem-handle=2416,i,10907682082671998441,6569165472756367529,524288 --field-trial-handle=1968,i,9340162491768191161,9854723352151935107,262144 --variations-seed-version --pseudonymization-salt-handle=1976,i,10129914958374300994,4702773526486824245,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2428 /prefetch:13 /pfhostedapp:16d66c3fdae9aff16019ae6098e2a671b0513d55
+9732	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=renderer --noerrdialogs --user-data-dir="C:\Users\tanmayirtargetclient\AppData\Local\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=Widgets.exe --webview-exe-version=526.21100.10.0 --embedded-browser-webview=1 --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags --device-scale-factor=1.5 --num-raster-threads=1 --renderer-client-id=5 --launch-time-ticks=528409086 --ram-no-pressure-read-main-dll --metrics-shmem-handle=3744,i,10871120069188270139,14162548493039245726,2097152 --field-trial-handle=1968,i,9340162491768191161,9854723352151935107,262144 --variations-seed-version --pseudonymization-salt-handle=1976,i,10129914958374300994,4702773526486824245,4 --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=3760 /pfhostedapp:16d66c3fdae9aff16019ae6098e2a671b0513d55 /prefetch:1
+12820	OneDrive.exe	-
+12896	OneDriveSetup.	-
+7852	AppActions.exe	-
+8224	OneDrive.exe	 /updateInstalled /background
+1148	OneDrive.Sync.	/silentConfig
+12908	backgroundTask	"C:\Windows\system32\backgroundTaskHost.exe" -ServerName:App.AppXe9cvj1thv1hmcw0cs98xm3r97tyzy2xs.mca
+10452	RuntimeBroker.	-
+10912	taskhostw.exe	taskhostw.exe
+2780	svchost.exe	-
+10352	csrss.exe	-
+1400	winlogon.exe	winlogon.exe {F420B36A-5FFF-4E73-ABF0-E57877210000}
+1704	fontdrvhost.ex	"fontdrvhost.exe"
+6136	dwm.exe	"dwm.exe"
+2696	rdpclip.exe	-
+6456	sihost.exe	sihost.exe
+13272	svchost.exe	C:\Windows\system32\svchost.exe -k UnistackSvcGroup -s CDPUserSvc
+13252	svchost.exe	-
+8284	svchost.exe	C:\Windows\system32\svchost.exe -k UnistackSvcGroup -s WpnUserService
+11656	taskhostw.exe	taskhostw.exe {222A245B-E637-4AE9-A93F-A59CA119A75E}
+8924	MicrosoftEdgeU	"C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe" /c
+6392	userinit.exe	-
+9652	explorer.exe	C:\Windows\Explorer.EXE
+10940	ShellHost.exe	"C:\Windows\System32\ShellHost.exe"
+2876	CrossDeviceRes	-
+10268	msedge.exe	-
+3700	svchost.exe	-
+13512	StartMenuExper	-
+13568	SearchHost.exe	"C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe" -ServerName:CortanaUI.AppXstmwaab17q5s3y22tp6apqz7a45vwv65.mca
+13784	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+13852	svchost.exe	-
+14324	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --embedded-browser-webview=1 --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --user-data-dir="C:\Users\alice\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --noerrdialogs --disable-features=msSmartScreenProtection --edge-webview-enable-mojo-ipcz --enable-features=msEdgeFluentOverlayScrollbar --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version )" --lang=en-US --mojo-named-platform-channel-pipe=13568.14292.5034410546801025505 /pfhostedapp:a0fee9f09b7b7a57a4a18e78a3e3829510e0f849
+13736	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=crashpad-handler --user-data-dir=C:\Users\alice\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView /prefetch:4 /pfhostedapp:a0fee9f09b7b7a57a4a18e78a3e3829510e0f849 --monitor-self-annotation=ptype=crashpad-handler --database=C:\Users\alice\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView\Crashpad --annotation=IsOfficialBuild=1 --annotation=channel= --annotation=chromium-version=152.0.7977.83 "--annotation=exe=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --annotation=plat=Win64 "--annotation=prod=Edge WebView2" --annotation=ver=152.0.4191.66 --initial-client-data=0x16c,0x170,0x174,0x148,0x180,0x7ffd0001e2a0,0x7ffd0001e2b0,0x7ffd0001e2c0
+14488	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --noerrdialogs --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version )" --user-data-dir="C:\Users\alice\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --embedded-browser-webview=1 --startup-read-main-dll --metrics-shmem-handle=1892,i,15914661452672962517,7682631220485231770,524288 --field-trial-handle=2084,i,2479692712509441208,2035455242482550094,262144 --enable-features=msEdgeFluentOverlayScrollbar --disable-features=msSmartScreenProtection --variations-seed-version --pseudonymization-salt-handle=2088,i,16487610343356863207,3207850572902928859,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2160 /prefetch:11 /pfhostedapp:a0fee9f09b7b7a57a4a18e78a3e3829510e0f849
+14496	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=gpu-process --noerrdialogs --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version )" --user-data-dir="C:\Users\alice\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --embedded-browser-webview=1 --gpu-preferences=WAAAAAAAAADgAAAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --startup-read-main-dll --metrics-shmem-handle=1740,i,3754202104950140506,5238538741628875563,262144 --field-trial-handle=2084,i,2479692712509441208,2035455242482550094,262144 --enable-features=msEdgeFluentOverlayScrollbar --disable-features=msSmartScreenProtection --variations-seed-version --pseudonymization-salt-handle=2088,i,16487610343356863207,3207850572902928859,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2080 /prefetch:2 /pfhostedapp:a0fee9f09b7b7a57a4a18e78a3e3829510e0f849
+14716	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --noerrdialogs --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version )" --user-data-dir="C:\Users\alice\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --embedded-browser-webview=1 --startup-read-main-dll --metrics-shmem-handle=1976,i,8246260900897261052,10385572180685924273,524288 --field-trial-handle=2084,i,2479692712509441208,2035455242482550094,262144 --enable-features=msEdgeFluentOverlayScrollbar --disable-features=msSmartScreenProtection --variations-seed-version --pseudonymization-salt-handle=2088,i,16487610343356863207,3207850572902928859,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2664 /prefetch:13 /pfhostedapp:a0fee9f09b7b7a57a4a18e78a3e3829510e0f849
+14772	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=renderer --noerrdialogs --user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26200.9445) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36 Edge/18.26200 IsWebView2/True (WebView2Version )" --user-data-dir="C:\Users\alice\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchHost.exe --webview-exe-version=2607.28006.200.0 --embedded-browser-webview=1 --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags --device-scale-factor=1.5 --num-raster-threads=1 --renderer-client-id=5 --launch-time-ticks=3281167620 --ram-no-pressure-read-main-dll --metrics-shmem-handle=3792,i,5167583871523221666,17595087913736984968,2097152 --field-trial-handle=2084,i,2479692712509441208,2035455242482550094,262144 --enable-features=msEdgeFluentOverlayScrollbar --disable-features=msSmartScreenProtection --variations-seed-version --pseudonymization-salt-handle=2088,i,16487610343356863207,3207850572902928859,4 --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=3800 /pfhostedapp:a0fee9f09b7b7a57a4a18e78a3e3829510e0f849 /prefetch:1
+15860	ctfmon.exe	/QuitInfo:00000000000003C8;0000000000000324; 
+6052	UserOOBEBroker	C:\Windows\System32\oobe\UserOOBEBroker.exe -Embedding
+3808	SecurityHealth	"C:\Windows\System32\SecurityHealthSystray.exe" 
+11596	AppActions.exe	-
+9940	OneDrive.exe	 /updateInstalled /background
+3104	OneDrive.Sync.	/silentConfig
+8764	backgroundTask	"C:\Windows\system32\backgroundTaskHost.exe" -ServerName:App.AppXe9cvj1thv1hmcw0cs98xm3r97tyzy2xs.mca
+13616	RuntimeBroker.	-
+15776	cmd.exe	"C:\Windows\system32\cmd.exe" 
+5116	conhost.exe	\??\C:\Windows\system32\conhost.exe 0x4
+5800	OpenConsole.ex	-
+11896	WindowsTermina	-
+1192	svchost.exe	-
+6372	svchost.exe	-
+12792	svchost.exe	-
+16256	LogonUI.exe	"LogonUI.exe" /flags:0x0 /state0:0xa3767055 /state1:0x41c64e6d
+8436	Widgets.exe	"C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience_526.21100.40.0_x64__cw5n1h2txyewy\Dashboard\Widgets.exe" -ServerName:Microsoft.Windows.DashboardServer
+14224	WidgetService.	-
+12292	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --embedded-browser-webview=1 --webview-exe-name=Widgets.exe --webview-exe-version=526.21100.10.0 --user-data-dir="C:\Users\alice\AppData\Local\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\LocalState\EBWebView" --noerrdialogs --disk-cache-size=52428800 --edge-webview-is-background --lang=en-US --mojo-named-platform-channel-pipe=8436.2720.17725309587724462132 /pfhostedapp:93a26c182fac80253d3bc4b4a4b4e6313722b580
+9348	msedgewebview2	-
+4344	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=gpu-process --noerrdialogs --user-data-dir="C:\Users\alice\AppData\Local\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=Widgets.exe --webview-exe-version=526.21100.10.0 --embedded-browser-webview=1 --gpu-preferences=WAAAAAAAAADgAAAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --startup-read-main-dll --metrics-shmem-handle=1756,i,8472716940464968648,7413634372966648540,262144 --field-trial-handle=2036,i,6389198749224212990,8332113715471613916,262144 --variations-seed-version --pseudonymization-salt-handle=2040,i,14954386625264882528,4547396603144176490,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2032 /prefetch:2 /pfhostedapp:93a26c182fac80253d3bc4b4a4b4e6313722b580
+12920	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\152.0.4191.66\msedgewebview2.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --noerrdialogs --user-data-dir="C:\Users\alice\AppData\Local\Packages\MicrosoftWindows.Client.WebExperience_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=Widgets.exe --webview-exe-version=526.21100.10.0 --embedded-browser-webview=1 --startup-read-main-dll --metrics-shmem-handle=1892,i,14047429273798138627,3674057368336649939,524288 --field-trial-handle=2036,i,6389198749224212990,8332113715471613916,262144 --variations-seed-version --pseudonymization-salt-handle=2040,i,14954386625264882528,4547396603144176490,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2296 /prefetch:11 /pfhostedapp:93a26c182fac80253d3bc4b4a4b4e6313722b580
+15232	RuntimeBroker.	-
+5468	msedgewebview2	-
+10976	msedgewebview2	-
+7392	msedge.exe	-
+5568	mmc.exe	"C:\Windows\system32\mmc.exe" "C:\Windows\system32\eventvwr.msc" /s
+5712	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" 
+14264	msedge.exe	-
+6984	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --startup-read-main-dll --metrics-shmem-handle=1952,i,1707753094462879488,16461783169592775873,524288 --field-trial-handle=2324,i,12926461197247071709,1977944972258777329,262144 --variations-seed-version --pseudonymization-salt-handle=2328,i,4971329366921575541,14700714906177476256,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2420 /prefetch:11
+14036	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=gpu-process --gpu-preferences=WAAAAAAAAADgAAAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --startup-read-main-dll --metrics-shmem-handle=1796,i,14302694898533166220,6606773673679209355,262144 --field-trial-handle=2324,i,12926461197247071709,1977944972258777329,262144 --variations-seed-version --pseudonymization-salt-handle=2328,i,4971329366921575541,14700714906177476256,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2316 /prefetch:2
+6076	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --startup-read-main-dll --metrics-shmem-handle=2628,i,12546785684827272725,3774615237153072598,524288 --field-trial-handle=2324,i,12926461197247071709,1977944972258777329,262144 --variations-seed-version --pseudonymization-salt-handle=2328,i,4971329366921575541,14700714906177476256,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2640 /prefetch:13
+3228	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=edge_search_indexer.mojom.SearchIndexerInterfaceBroker --lang=en-US --service-sandbox-type=search_indexer --message-loop-type-ui --ram-no-pressure-read-main-dll --metrics-shmem-handle=8604,i,12134815682478495228,3079910798288770157,524288 --field-trial-handle=2324,i,12926461197247071709,1977944972258777329,262144 --variations-seed-version --pseudonymization-salt-handle=2328,i,4971329366921575541,14700714906177476256,4 --trace-process-track-uuid=3190709019108336209 --mojo-platform-channel-handle=7636 /prefetch:14
+13028	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+12128	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --pdf-upsell-enabled --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags --device-scale-factor=1.5 --num-raster-threads=1 --renderer-client-id=52 --launch-time-ticks=7802579136 --skip-read-main-dll --metrics-shmem-handle=5360,i,13066432948301794000,12430441655652579852,2097152 --field-trial-handle=2324,i,12926461197247071709,1977944972258777329,262144 --variations-seed-version --pseudonymization-salt-handle=2328,i,4971329366921575541,14700714906177476256,4 --trace-process-track-uuid=3190709035038047642 --mojo-platform-channel-handle=3956 /prefetch:1
+7432	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=on_device_model.mojom.OnDeviceModelService --lang=en-US --service-sandbox-type=on_device_model_execution --skip-read-main-dll --metrics-shmem-handle=4932,i,3632424023381749682,15206732186880978382,524288 --field-trial-handle=2324,i,12926461197247071709,1977944972258777329,262144 --variations-seed-version --pseudonymization-salt-handle=2328,i,4971329366921575541,14700714906177476256,4 --trace-process-track-uuid=3190709036912131340 --mojo-platform-channel-handle=3696 /prefetch:14
+12944	LogonUI.exe	"LogonUI.exe" /flags:0x0 /state0:0xa2a72855 /state1:0x41c64e6d
+5020	powershell_ise	"C:\Windows\system32\WindowsPowerShell\v1.0\PowerShell_ISE.exe" 
+13408	conhost.exe	-
+12148	WUDFHost.exe	"C:\Windows\System32\WUDFHost.exe" -HostGUID:{193a1820-d9ac-4997-8c55-be817523f6aa} -IoEventPortName:\UMDFCommunicationPorts\WUDF\HostProcess-5a59b900-245d-4f49-b286-5136c2dc8e3b -SystemEventPortName:\UMDFCommunicationPorts\WUDF\HostProcess-43bcd3a3-9cd7-46e8-b678-89a40437caed -IoCancelEventPortName:\UMDFCommunicationPorts\WUDF\HostProcess-861fb7c4-93ae-4f4d-9c7a-58c5dcc733f9 -NonStateChangingEventPortName:\UMDFCommunicationPorts\WUDF\HostProcess-d60d96d4-5c1c-44c3-9c8e-f91a0852f232 -LifetimeId:d261bb61-3d6a-40d2-9948-922df963ae69 -DeviceGroupId: -HostArg:16
+108	svchost.exe	-
+7984	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --flag-switches-begin --flag-switches-end --no-startup-window
+13068	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=crashpad-handler "--user-data-dir=C:\Users\tanmayirtargetclient\AppData\Local\Microsoft\Edge\User Data" /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler "--database=C:\Users\tanmayirtargetclient\AppData\Local\Microsoft\Edge\User Data\Crashpad" --annotation=IsOfficialBuild=1 --annotation=channel= --annotation=chromium-version=152.0.7977.83 "--annotation=exe=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --annotation=plat=Win64 --annotation=prod=Edge --annotation=ver=152.0.4191.66 --initial-client-data=0x274,0x278,0x27c,0x270,0x284,0x7ffd0001e2a0,0x7ffd0001e2b0,0x7ffd0001e2c0
+236	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=gpu-process --gpu-preferences=WAAAAAAAAADgAAAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --startup-read-main-dll --metrics-shmem-handle=1728,i,10251017402913137424,9849305831828049394,262144 --field-trial-handle=2204,i,2700863187257649082,16650519727748384124,262144 --variations-seed-version --pseudonymization-salt-handle=2208,i,2068794717416915780,13005803855252790722,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2196 /prefetch:2
+15664	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --startup-read-main-dll --metrics-shmem-handle=1924,i,17821905732017599608,5520459345092957923,524288 --field-trial-handle=2204,i,2700863187257649082,16650519727748384124,262144 --variations-seed-version --pseudonymization-salt-handle=2208,i,2068794717416915780,13005803855252790722,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2412 /prefetch:11
+7176	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --startup-read-main-dll --metrics-shmem-handle=2440,i,8724591186492862710,2425578911135331488,524288 --field-trial-handle=2204,i,2700863187257649082,16650519727748384124,262144 --variations-seed-version --pseudonymization-salt-handle=2208,i,2068794717416915780,13005803855252790722,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2556 /prefetch:13
+13508	msedge.exe	-
+14528	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=edge_search_indexer.mojom.SearchIndexerInterfaceBroker --lang=en-US --service-sandbox-type=search_indexer --message-loop-type-ui --ram-no-pressure-read-main-dll --metrics-shmem-handle=6092,i,6980526797241376282,6232850342045652370,524288 --field-trial-handle=2204,i,2700863187257649082,16650519727748384124,262144 --variations-seed-version --pseudonymization-salt-handle=2208,i,2068794717416915780,13005803855252790722,4 --trace-process-track-uuid=3190708998493415531 --mojo-platform-channel-handle=6316 /prefetch:14
+13024	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+5028	dllhost.exe	"C:\Windows\system32\DllHost.exe" /Processid:{9F156763-7844-4DC4-B2B1-901F640F5155}
+12924	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --continue-active-setup --flag-switches-begin --flag-switches-end --no-startup-window
+7596	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=crashpad-handler "--user-data-dir=C:\Users\alice\AppData\Local\Microsoft\Edge\User Data" /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler "--database=C:\Users\alice\AppData\Local\Microsoft\Edge\User Data\Crashpad" --annotation=IsOfficialBuild=1 --annotation=channel= --annotation=chromium-version=152.0.7977.83 "--annotation=exe=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --annotation=plat=Win64 --annotation=prod=Edge --annotation=ver=152.0.4191.66 --initial-client-data=0x274,0x278,0x27c,0x270,0x2d4,0x7ffd0001e2a0,0x7ffd0001e2b0,0x7ffd0001e2c0
+2160	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=gpu-process --gpu-preferences=WAAAAAAAAADgAAAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --startup-read-main-dll --metrics-shmem-handle=1748,i,11468273925552257640,651497413610684275,262144 --field-trial-handle=2232,i,15190454810837676158,5162312288732587543,262144 --variations-seed-version --pseudonymization-salt-handle=2236,i,17269282181689965322,6622255863536856236,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2228 /prefetch:2
+10612	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --startup-read-main-dll --metrics-shmem-handle=1900,i,14811112919534186043,9267862503393368366,524288 --field-trial-handle=2232,i,15190454810837676158,5162312288732587543,262144 --variations-seed-version --pseudonymization-salt-handle=2236,i,17269282181689965322,6622255863536856236,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2348 /prefetch:11
+15300	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --startup-read-main-dll --metrics-shmem-handle=2540,i,4955739533740175334,1574069133686349096,524288 --field-trial-handle=2232,i,15190454810837676158,5162312288732587543,262144 --variations-seed-version --pseudonymization-salt-handle=2236,i,17269282181689965322,6622255863536856236,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2580 /prefetch:13
+5752	WaSecAgentProv	"C:\WindowsAzure\SecAgent\WaSecAgentProv.exe" -startPoll C:\WindowsAzure\Logs\ 168.63.129.16 5248000 3600000 21600000
+2536	conhost.exe	\??\C:\Windows\system32\conhost.exe 0x4
+15260	WmiPrvSE.exe	C:\Windows\system32\wbem\wmiprvse.exe
+16088	svchost.exe	C:\Windows\system32\svchost.exe -k GPSvcGroup
+15680	SearchProtocol	"C:\Windows\System32\SearchProtocolHost.exe" Global\UsGthrFltPipeMssGthrPipe59_ Global\UsGthrCtrlFltPipeMssGthrPipe59 1 -2147483646 "Software\Microsoft\Windows Search" "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT; MS Search 4.0 Robot)" "C:\ProgramData\Microsoft\Search\Data\Temp\usgthrsvc" "DownLevelDaemon" 
+12164	SearchFilterHo	"C:\Windows\System32\SearchFilterHost.exe" 936 3180 3176 916 {0E5DCEC5-7795-4E38-9621-94DFD9F9A421}
+12624	backgroundTask	-
+1736	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+15024	go-winpmem_amd	"C:\Tools\WinPmem\go-winpmem_amd64_1.0-rc2_signed.exe" acquire --progress C:\Users\tanmayirtargetclient\Desktop\IR-Evidence\Memory\Client-01-Memory.raw

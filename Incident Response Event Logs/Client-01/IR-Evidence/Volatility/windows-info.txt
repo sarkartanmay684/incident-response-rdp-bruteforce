@@ -1,0 +1,24 @@
+﻿Volatility 3 Framework 2.28.0
+
+Variable	Value
+
+Kernel Base	0xf807eb800000
+DTB	0x69f000
+Symbols	file:///C:/Users/sarka/AppData/Local/Python/pythoncore-3.14-64/Lib/site-packages/volatility3/symbols/windows/ntkrnlmp.pdb/8CB8E27C9BCA95EA7FD026E739740C9D-1.json.xz
+Is64Bit	True
+IsPAE	False
+layer_name	0 WindowsIntel32e
+memory_layer	1 FileLayer
+KdVersionBlock	0xf807ec60aa20
+Major/Minor	15.26100
+MachineType	34404
+KeNumberProcessors	2
+SystemTime	2026-09-12 03:28:04+00:00
+NtSystemRoot	C:\Windows
+NtProductType	NtProductWinNt
+NtMajorVersion	10
+NtMinorVersion	0
+PE MajorOperatingSystemVersion	10
+PE MinorOperatingSystemVersion	0
+PE Machine	34404
+PE TimeDateStamp	Wed Apr 25 01:11:50 2018
