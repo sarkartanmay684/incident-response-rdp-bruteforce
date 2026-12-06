@@ -1,0 +1,11 @@
+Collection time UTC: 2026-09-12T07:36:47.8849450Z
+Computer: Incident-Respon
+Artifact: HKLM\SAM
+Result: Not collected
+Reason: reg.exe returned Access is denied
+Action: Security protections were not disabled.
+
+Follow-up:
+Manual reg.exe acquisition: Blocked with Access is denied
+KAPE acquisition: Successful
+KAPE SAM path: KAPE\C\Windows\System32\config\SAM
